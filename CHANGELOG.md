@@ -12,6 +12,17 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.2 — 2026-11-29
+
+- This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.2; on those platforms, keep using 0.5.3.
+- Session status reaches the taskbar and the tray: the taskbar button shows the status of the terminal tab in front (a turning badge while it works, a progress bar when a program reports progress), and the tray menu opens with a "Waiting for you" section. Tabs, panes, the sidebar and the Workspaces overview share one status icon, and live states keep moving even with Windows animation effects off.
+- Pin workspaces to the top of the sidebar and put them in your own order by dragging, with Alt+Shift+Up/Down, or from the right-click menu; Ctrl+1…9 follow that order.
+- Markdown files in a repository open as a preview, with Source and Split views, a rich-text Edit view that asks first when saving would rewrite lines, and export to HTML, PDF, rich text or a note.
+- The panes of a split tab can be named; images in notes can be viewed, zoomed, copied and saved; the Files tree creates and renames entries in place.
+- Git: the Changes panel shows the running operation with Cancel, offers Clear stale lock for a left-over `index.lock`, names the cause of a failure, and moves discarded untracked files to the Recycle Bin. Closing a workspace, quitting and restarting ask before losing work.
+- Fixes: typing after a click on a note's task checkbox; Discard dropping staged changes; Stage all on thousands of files; projects opened at a folder inside a repository; diffs under some Git settings; hunk actions on Windows line endings; the Changes panel not updating while an agent writes; a terminal that missed output.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows an "unrecognised app" warning on first run.
+
 ### 0.6.1 — 2026-10-27
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.1; on those platforms, keep using 0.5.3.
