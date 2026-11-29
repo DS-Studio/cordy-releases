@@ -15,15 +15,15 @@ Cordy 系列产品的公开下载、更新日志与问题反馈入口。
 
 <!-- BEGIN:DOWNLOADS -->
 
-### Cordy 桌面端 0.6.2
+### Cordy 桌面端 0.6.3
 
-发布于 2026-11-28 · [发布说明](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.2)
+发布于 2026-11-29 · [发布说明](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.3)
 
 | 平台 | 架构 | 文件 | 大小 | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Windows | x64 | [cordy-desktop-0.6.2-win-x64.exe](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.2/cordy-desktop-0.6.2-win-x64.exe) | 124.6 MB | `c776955f9735` |
+| Windows | x64 | [cordy-desktop-0.6.3-win-x64.exe](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.3/cordy-desktop-0.6.3-win-x64.exe) | 124.7 MB | `8c2b755879fe` |
 
-> 0.6.2 仅提供 Windows x64 版本。macOS（Apple Silicon）与 Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Windows on ARM 版本。Windows 安装包未做代码签名，首次运行时 Windows SmartScreen 会弹出警告——见安装文档。
+> 0.6.3 仅提供 Windows x64 版本。macOS（Apple Silicon）与 Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Windows on ARM 版本。Windows 安装包未做代码签名，首次运行时 Windows SmartScreen 会弹出警告——见安装文档。
 
 ### Cordy 浏览器扩展 2.6.0
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T18:54:23.473Z",
+  "generated": "2026-11-29T18:30:34.587Z",
   "site": "https://cordy.dsdev.cn",
   "repo": "DS-Studio/cordy-releases",
   "products": [
@@ -8,19 +8,19 @@
       "name": "Cordy Desktop",
       "nameZh": "Cordy 桌面端",
       "status": "released",
-      "version": "0.6.2",
-      "tag": "desktop-v0.6.2",
-      "releasedAt": "2026-11-28T18:54:23.473Z",
+      "version": "0.6.3",
+      "tag": "desktop-v0.6.3",
+      "releasedAt": "2026-11-29T18:30:34.587Z",
       "channel": null,
-      "notes": "0.6.2 is available for Windows x64 only. For macOS (Apple Silicon) and Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Windows-on-ARM build. The Windows installer is not code-signed, so Windows SmartScreen warns you on first run — see the install guide.",
-      "notesZh": "0.6.2 仅提供 Windows x64 版本。macOS（Apple Silicon）与 Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Windows on ARM 版本。Windows 安装包未做代码签名，首次运行时 Windows SmartScreen 会弹出警告——见安装文档。",
+      "notes": "0.6.3 is available for Windows x64 only. For macOS (Apple Silicon) and Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Windows-on-ARM build. The Windows installer is not code-signed, so Windows SmartScreen warns you on first run — see the install guide.",
+      "notesZh": "0.6.3 仅提供 Windows x64 版本。macOS（Apple Silicon）与 Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Windows on ARM 版本。Windows 安装包未做代码签名，首次运行时 Windows SmartScreen 会弹出警告——见安装文档。",
       "assets": [
         {
-          "file": "cordy-desktop-0.6.2-win-x64.exe",
+          "file": "cordy-desktop-0.6.3-win-x64.exe",
           "os": "Windows",
           "arch": "x64",
-          "size": 130685607,
-          "sha256": "c776955f9735f6e18a7dcf6b605b8f06aaff094bd7b271bdc7a5e639bf229baf"
+          "size": 130765589,
+          "sha256": "8c2b755879fedd047e785c9fcbb8484106efd58f139a0bb9cc4474f0786aa70d"
         }
       ]
     },
