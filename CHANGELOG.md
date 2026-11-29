@@ -12,6 +12,15 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.3 — 2026-11-30
+
+- This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.3; on those platforms, keep using 0.5.3.
+- Deleting a project or a Workspace from the sidebar now archives it, after a confirmation, with Undo. Archive, at the bottom of the sidebar, restores a project or a Workspace with its notes, attachments, tabs and layout, and is the only place to delete one permanently. Files on disk are never touched.
+- After an update, the first launch shows what changed since the version you last saw. The full changelog is in About, the command palette and the tray menu.
+- The hover buttons of a split pane show tooltips, and an unnamed pane no longer draws its status icon over its terminal's first line.
+- Fixes: the taskbar badge and tray dot now stop as soon as an agent finishes, instead of about two seconds later; upgrading into the same folder no longer unpins Cordy from the taskbar and the Start menu (from this version's installer on); links a terminal program prints as hyperlinks open on a click without a "potentially dangerous" prompt; clicking a Workspace's name in the collapsed sidebar opens it.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows an "unrecognised app" warning on first run.
+
 ### 0.6.2 — 2026-11-29
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.2; on those platforms, keep using 0.5.3.
