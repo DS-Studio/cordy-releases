@@ -131,18 +131,19 @@ const EXPECTED_ASSETS = {
         ];
       }
       // 0.5.4 (2026-09-27), 0.5.5 (2026-10-15), 0.6.0 (2026-10-22), 0.6.1
-      // (2026-10-27), 0.6.2 (2026-11-29) and 0.6.3 (2026-11-30) were
-      // published for Windows only, by maintainer decision: no macOS or Linux
-      // packages were built for them, and those platforms stay on 0.5.3. The
-      // exception names these versions exactly, so a later release with a
-      // missing platform still aborts the run.
+      // (2026-10-27), 0.6.2 (2026-11-29), 0.6.3 (2026-11-30) and 0.6.4
+      // (2026-12-07) were published for Windows only, by maintainer decision:
+      // no macOS or Linux packages were built for them, and those platforms
+      // stay on 0.5.3. The exception names these versions exactly, so a later
+      // release with a missing platform still aborts the run.
       if (
         version === '0.5.4' ||
         version === '0.5.5' ||
         version === '0.6.0' ||
         version === '0.6.1' ||
         version === '0.6.2' ||
-        version === '0.6.3'
+        version === '0.6.3' ||
+        version === '0.6.4'
       ) {
         return [
           `cordy-desktop-${version}-win-x64.exe`,

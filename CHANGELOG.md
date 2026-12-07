@@ -12,6 +12,17 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.4 — 2026-12-07
+
+- This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.4; on those platforms, keep using 0.5.3.
+- 20 built-in CLI agent presets out of the box, including Amp, Antigravity (`agy`), Aider, Cline, Continue, Goose, Kilo Code, OpenCode, Qwen Code, Auggie, Droid, and Vibe alongside Claude Code, Codex, Cursor, Gemini, and Copilot.
+- Pin projects to the top of the sidebar and reorder them by dragging, via the right-click menu, or with keyboard shortcuts; working-tab counts now appear on the top bar, project headers, Workspace rows, and the Workspaces overview, and clicking the top-bar chip jumps straight to a working session.
+- The performance monitor now includes a per-agent Trace view tracking terminal throughput, frame rates, backlog pressure, resyncs, and mode-guard activity.
+- Links in notes, Markdown previews, and terminals now open in the built-in browser by default (Shift+click still uses your system browser). Cold startup, the local runtime, project search (virtualized for large result sets), and note validation are substantially faster.
+- Fixes: choosing Keep Running in the quit confirmation keeps Cordy running in the tray instead of closing the app; note TODO blocks can now be dragged and reordered; long-running TUI agents (such as Amp) no longer freeze the UI or stall on background startup animations before accepting input; terminal mouse and focus escape sequences no longer leak into shell prompts; hardened quit, layout save, and workspace path boundaries.
+- Automatic one-way upgrade for legacy v2 / pre-0.5.4 profiles has been retired.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows an "unrecognised app" warning on first run.
+
 ### 0.6.3 — 2026-11-30
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.3; on those platforms, keep using 0.5.3.

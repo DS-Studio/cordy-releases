@@ -8,6 +8,17 @@ Cordy 系列产品的公开发布历史。每个产品一个章节，新版本�
 
 ## Cordy 桌面端
 
+### 0.6.4 — 2026-12-07
+
+- 本版本仅提供 Windows（x64）安装包。0.6.4 没有 macOS 与 Linux 安装包，这两个平台请继续使用 0.5.3。
+- 内置 20 款常用 CLI agent 预设：在 Claude Code、Codex、Cursor、Gemini、Copilot 之外，新增 Amp、Antigravity（`agy`）、Aider、Cline、Continue、Goose、Kilo Code、OpenCode、Qwen Code、Auggie、Droid、Vibe 等预设，开箱即用。
+- 左侧边栏现在支持固定项目与拖拽排序（也可通过右键菜单或快捷键调整）；顶栏、项目分组、workspace 行与 Workspaces 总览均会显示实时工作中 tab 数量，点击顶栏徽标可直接跳到工作中的会话。
+- 性能监控弹窗新增逐 agent 的 Trace 诊断视图，实时展示终端输出吞吐、帧率、积压丢帧、快照重同步与模式保护状态。
+- 笔记、Markdown 预览与终端中的网页链接现在默认直接在内置浏览器打开（Shift+单击仍用系统浏览器）；冷启动体积缩减近一半，本地运行时、大容量项目搜索（虚拟列表）与笔记校验均有大幅提速。
+- 修复：退出确认框点击「Keep Running」现在会收起到托盘保持后台运行，不再关闭应用；笔记 TODO 块现可正常拖拽排序；长对话 TUI agent（如 Amp）不再导致界面卡顿或在切回后被开机动画阻塞输入；不再向命令行提示符泄漏鼠标与焦点转义序列；加固退出状态机、布局保存与路径边界。
+- 退役了极早期 v2 / 0.5.4 之前配置文件的自动单向升级路径。
+- Windows 安装包仍未进行代码签名，首次运行时 Windows SmartScreen 会显示"未识别应用"提示。
+
 ### 0.6.3 — 2026-11-30
 
 - 本版本仅提供 Windows（x64）安装包。0.6.3 没有 macOS 与 Linux 安装包，这两个平台请继续使用 0.5.3。
