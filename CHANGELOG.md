@@ -12,6 +12,15 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.5 — 2026-12-08
+
+- This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.5; on those platforms, keep using 0.5.3.
+- Every built-in CLI agent preset now displays its own brand icon across the preset bar, tabs, and settings, and Terminal preset settings include per-preset reset buttons plus a one-click Reset Defaults action.
+- The performance monitor now separates Cordy itself from running Agents & shells across the top-bar chip (defaulting to Cordy Mem · Agent Mem · CPU), compact popover, and detailed dialog, with clearer GPU system-memory labeling.
+- Manually stopping or exiting an agent launched from a preset tab no longer clears the terminal; normal-buffer history stays in scrollback while exiting alternate screen and resetting TUI input modes before returning to a fresh shell.
+- Fixes: hidden terminal panes no longer refit against collapsed layouts on cold start, eliminating residual history, character overlap, and tiny-console warnings on startup; terminal clipboard writes (OSC 52 and Ctrl+Shift+C) now retry briefly on transient Windows clipboard lock contention so copying text in TUI agents such as Antigravity (`agy`) reliably replaces prior clipboard contents.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows an "unrecognised app" warning on first run.
+
 ### 0.6.4 — 2026-12-07
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.4; on those platforms, keep using 0.5.3.
