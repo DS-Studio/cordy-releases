@@ -12,6 +12,14 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.7 — 2026-12-09
+
+- This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.7; on those platforms, keep using 0.5.3.
+- Pop-out workspace windows: pop any workspace out into its own standalone window from the workspace surface header or sidebar row (hover action and right-click menu), with an always-on-top pin toggle, a dock-back control, a compact placeholder in the main canvas keeping terminals/agents/notes under one live owner, click-to-focus from the sidebar, clean dock-back on window close without interrupting running sessions, and cross-restart persistence of window bounds and always-on-top preferences.
+- App-wide running status has moved from the top-bar summary chip to native OS taskbar overlay count badges on Windows (rendered at native DPI with compact framing) and Dock count badges on macOS.
+- Fixes: embedded browser panes defer cold webview mounting while hidden and recover from blank surfaces on reveal or reload; plain `Ctrl+C` selection copy in terminal panes now routes through the retrying `writeClipboard` path.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows an "unrecognised app" warning on first run.
+
 ### 0.6.6 — 2026-12-09
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.6; on those platforms, keep using 0.5.3.
