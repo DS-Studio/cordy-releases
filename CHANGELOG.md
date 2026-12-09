@@ -12,6 +12,13 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.6 — 2026-12-09
+
+- This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.6; on those platforms, keep using 0.5.3.
+- Running status indicators are now clearly distinguished across all three levels: Workspace rows display only their own current running status icon, Project headers show a compact outlined total of all running workspaces in that project, and the top bar summarizes active projects and total running sessions across all projects with a per-project breakdown on hover.
+- Reliability hardening across the local runtime, app lifecycle, Git, browser vault, and terminal sessions: safer process-tree cleanup and atomic terminal exit output flushing; more resilient agent supervision without idle-timer starvation or quiet-session resync storms; hardened quit, relaunch, close-to-tray suspend, and transient storage-recovery handling; exclusive idle locking for clearing stale Git `index.lock` files and ordered Git event flushing after window restore; deduplicated browser site permission prompts and in-page origin verification before filling saved passwords; and preserved cold-start terminal scrollback, background-tab resource cleanup, pinned split-pane exit protection, and reliable live agent state synchronization.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows an "unrecognised app" warning on first run.
+
 ### 0.6.5 — 2026-12-08
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.5; on those platforms, keep using 0.5.3.
