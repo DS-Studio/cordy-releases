@@ -12,6 +12,14 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.8 — 2026-12-09
+
+- This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.8; on those platforms, keep using 0.5.3.
+- Pop-out workspace fixes: live terminal output, resync, and exit events now route directly to the window hosting each workspace so popped-out terminals keep streaming continuously without leaking bytes across windows; pop-out windows wait for layout hydration before mounting the workspace surface and release parked runtimes after unmount so docking back preserves all running tabs, split panes, and sessions intact.
+- Multi-window and durability hardening: host-targeted embedded browser requests, scoped pop-out layout hydration, unsaved-work checks and flushes across all pop-out windows on app restart/close/archive, cross-window focus routing (including dock-back while primary is suspended to tray), quit-time pop-out geometry persistence, and cross-window appearance/shortcut/bookmark sync.
+- Terminal, notes, runtime, and security hardening: in-band RIS terminal snapshot reset, replay-backlog guard while hidden, runtime-crash auto-recovery during bootstrap, `NotePane` flush cache sync so reopening notes never reverts saved edits, timed-out runtime shutdown recovery, ConPTY exit output draining, monotonic lag ledger, terminal dimension bounds, Windows `.cmd`/`.bat` `call` wrapping for spaced paths with quoted arguments, pre-`dom-ready` `<webview>` security guards, dangling-symlink containment, UNC copy/move fixes, and Git/search/agent edge-case fixes.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows an "unrecognised app" warning on first run.
+
 ### 0.6.7 — 2026-12-09
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.7; on those platforms, keep using 0.5.3.
