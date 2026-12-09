@@ -16,15 +16,15 @@ published builds can be downloaded, verified, and discussed in one place.
 
 <!-- BEGIN:DOWNLOADS -->
 
-### Cordy Desktop 0.6.5
+### Cordy Desktop 0.6.6
 
-Released 2026-12-08 · [Release notes](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.5)
+Released 2026-12-09 · [Release notes](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.6)
 
 | Platform | Architecture | File | Size | SHA-256 |
 | --- | --- | --- | --- | --- |
-| Windows | x64 | [cordy-desktop-0.6.5-win-x64.exe](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.5/cordy-desktop-0.6.5-win-x64.exe) | 124.5 MB | `b7b61820d61f` |
+| Windows | x64 | [cordy-desktop-0.6.6-win-x64.exe](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.6/cordy-desktop-0.6.6-win-x64.exe) | 124.5 MB | `a100991d87b0` |
 
-> 0.6.5 is available for Windows x64 only. For macOS (Apple Silicon) and Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Windows-on-ARM build. The Windows installer is not code-signed, so Windows SmartScreen warns you on first run — see the install guide.
+> 0.6.6 is available for Windows x64 only. For macOS (Apple Silicon) and Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Windows-on-ARM build. The Windows installer is not code-signed, so Windows SmartScreen warns you on first run — see the install guide.
 
 ### Cordy for Chrome 2.6.0
 
