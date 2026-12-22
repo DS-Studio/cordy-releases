@@ -12,6 +12,14 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.10 — 2026-12-22
+
+- This release is for macOS on Apple Silicon (arm64) only. On Windows, keep using 0.6.8; on Linux, keep using 0.5.3.
+- Closing a terminal tab or pane on macOS now warns when a command is still running in it, including a background job, and names the command. An idle shell still closes without a prompt.
+- The macOS app now has Cordy's icon instead of Electron's default icon.
+- The app is signed ad-hoc, without an Apple certificate, and is not notarized. macOS blocks the first launch of each new version until you allow it in System Settings; see the macOS install guide.
+- The signature changes with every version, so after updating macOS may ask for permission to use the saved-password key in your keychain. If you refuse, saved browser passwords cannot be opened, but they are not deleted.
+
 ### 0.6.9 — 2026-12-22
 
 - This release is for macOS on Apple Silicon (arm64) only. On Windows, keep using 0.6.8; on Linux, keep using 0.5.3.
