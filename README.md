@@ -16,16 +16,17 @@ published builds can be downloaded, verified, and discussed in one place.
 
 <!-- BEGIN:DOWNLOADS -->
 
-### Cordy Desktop 0.6.10
+### Cordy Desktop 0.6.11
 
-Released 2026-12-22 · [Release notes](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.10)
+Released 2026-12-22 · [Release notes](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.11)
 
 | Platform | Architecture | File | Size | SHA-256 |
 | --- | --- | --- | --- | --- |
-| macOS | arm64 | [cordy-desktop-0.6.10-mac-arm64.dmg](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.10/cordy-desktop-0.6.10-mac-arm64.dmg) | 134.1 MB | `69d960264e9c` |
-| macOS | arm64 | [cordy-desktop-0.6.10-mac-arm64.zip](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.10/cordy-desktop-0.6.10-mac-arm64.zip) | 129.9 MB | `f72e6b31a53e` |
+| Windows | x64 | [cordy-desktop-0.6.11-win-x64.exe](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.11/cordy-desktop-0.6.11-win-x64.exe) | 124.9 MB | `b6d42e3f8d93` |
+| macOS | arm64 | [cordy-desktop-0.6.11-mac-arm64.dmg](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.11/cordy-desktop-0.6.11-mac-arm64.dmg) | 134.1 MB | `9a4746b13f8f` |
+| macOS | arm64 | [cordy-desktop-0.6.11-mac-arm64.zip](https://github.com/DS-Studio/cordy-releases/releases/download/desktop-v0.6.11/cordy-desktop-0.6.11-mac-arm64.zip) | 129.9 MB | `96540677aaf2` |
 
-> 0.6.10 is available for macOS on Apple Silicon only. For Windows (x64), use [Cordy Desktop 0.6.8](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.8). For Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Intel Mac or Windows-on-ARM build. The macOS app is not notarized and the Windows installer is not code-signed, so both systems warn you on first run — see the install guides.
+> 0.6.11 is available for Windows (x64) and for macOS on Apple Silicon. For Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Intel Mac or Windows-on-ARM build. The macOS app is not notarized and the Windows installer is not code-signed, so both systems warn you on first run — see the install guides.
 
 ### Cordy for Chrome 2.6.0
 

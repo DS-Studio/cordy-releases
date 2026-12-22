@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T10:55:53.370Z",
+  "generated": "2026-12-22T11:23:38.544Z",
   "site": "https://cordy.dsdev.cn",
   "repo": "DS-Studio/cordy-releases",
   "products": [
@@ -8,26 +8,33 @@
       "name": "Cordy Desktop",
       "nameZh": "Cordy 桌面端",
       "status": "released",
-      "version": "0.6.10",
-      "tag": "desktop-v0.6.10",
-      "releasedAt": "2026-12-22T10:55:53.364Z",
+      "version": "0.6.11",
+      "tag": "desktop-v0.6.11",
+      "releasedAt": "2026-12-22T11:23:38.538Z",
       "channel": null,
-      "notes": "0.6.10 is available for macOS on Apple Silicon only. For Windows (x64), use [Cordy Desktop 0.6.8](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.8). For Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Intel Mac or Windows-on-ARM build. The macOS app is not notarized and the Windows installer is not code-signed, so both systems warn you on first run — see the install guides.",
-      "notesZh": "0.6.10 仅提供 macOS（Apple Silicon）版本。Windows（x64）请使用 [Cordy 桌面端 0.6.8](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.8)，Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Intel Mac 与 Windows on ARM 版本。macOS 应用未经公证，Windows 安装包未做代码签名，首次运行时系统都会弹出警告——见安装文档。",
+      "notes": "0.6.11 is available for Windows (x64) and for macOS on Apple Silicon. For Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Intel Mac or Windows-on-ARM build. The macOS app is not notarized and the Windows installer is not code-signed, so both systems warn you on first run — see the install guides.",
+      "notesZh": "0.6.11 提供 Windows（x64）与 macOS（Apple Silicon）版本。Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Intel Mac 与 Windows on ARM 版本。macOS 应用未经公证，Windows 安装包未做代码签名，首次运行时系统都会弹出警告——见安装文档。",
       "assets": [
         {
-          "file": "cordy-desktop-0.6.10-mac-arm64.dmg",
-          "os": "macOS",
-          "arch": "arm64",
-          "size": 140651951,
-          "sha256": "69d960264e9c6c3cc8830dc0aac91e015fec921bdc5597dbb79598f59107031d"
+          "file": "cordy-desktop-0.6.11-win-x64.exe",
+          "os": "Windows",
+          "arch": "x64",
+          "size": 130929224,
+          "sha256": "b6d42e3f8d9330ed45750f6e72a8fdfd36421520d6c71c866a7032f0ab9ebbf6"
         },
         {
-          "file": "cordy-desktop-0.6.10-mac-arm64.zip",
+          "file": "cordy-desktop-0.6.11-mac-arm64.dmg",
           "os": "macOS",
           "arch": "arm64",
-          "size": 136204025,
-          "sha256": "f72e6b31a53e1b9efd8d95f1ef2e0c5b70519de83b3300d5ff99798dc402bc0b"
+          "size": 140655154,
+          "sha256": "9a4746b13f8f3b42d31e7fc66a319c9388e33c93f40f8fa67a538322e507b6d1"
+        },
+        {
+          "file": "cordy-desktop-0.6.11-mac-arm64.zip",
+          "os": "macOS",
+          "arch": "arm64",
+          "size": 136205880,
+          "sha256": "96540677aaf2c09e3ae43c7ecd5e662e829a6f4dca5969490b1f7acf827a1a67"
         }
       ]
     },
