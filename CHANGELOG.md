@@ -12,6 +12,17 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.11 — 2026-12-22
+
+- This release is for Windows (x64) and for macOS on Apple Silicon (arm64). On Linux, keep using 0.5.3.
+- On macOS nothing changes from 0.6.10. On Windows it is the first package since 0.6.8, and the next three changes are new there.
+- Workspaces and notes from 0.5.3 and 0.5.4 open again: versions 0.6.4 to 0.6.8 stopped on "Workspace data needs recovery". They are converted on the first launch, and the original files are kept next to the new ones. If you are on that screen now, choose Restore backup after updating.
+- A workspace's notes can be exported to a zip larger than 4 GB in total or with more than 65,535 files. A single attached file of 4 GB or more is still refused.
+- Pressing Escape inside a submenu closes the whole menu. The left arrow key still goes back one level.
+- The Windows installer is still not code-signed, so Windows SmartScreen shows a warning on first run.
+- The macOS app is signed ad-hoc, without an Apple certificate, and is not notarized. macOS blocks the first launch of each new version until you allow it in System Settings; see the macOS install guide.
+- The macOS signature changes with every version, so after updating macOS may ask for permission to use the saved-password key in your keychain. If you refuse, saved browser passwords cannot be opened, but they are not deleted.
+
 ### 0.6.10 — 2026-12-22
 
 - This release is for macOS on Apple Silicon (arm64) only. On Windows, keep using 0.6.8; on Linux, keep using 0.5.3.

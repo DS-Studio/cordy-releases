@@ -165,6 +165,16 @@ const EXPECTED_ASSETS = {
           `cordy-desktop-${version}-mac-arm64.zip`,
         ];
       }
+      // 0.6.11 (2026-12-22) was published for Windows and macOS: Linux stays on
+      // 0.5.3.
+      if (version === '0.6.11') {
+        return [
+          `cordy-desktop-${version}-win-x64.exe`,
+          `cordy-desktop-${version}-win-x64.exe.blockmap`,
+          `cordy-desktop-${version}-mac-arm64.dmg`,
+          `cordy-desktop-${version}-mac-arm64.zip`,
+        ];
+      }
       return [
         `cordy-desktop-${version}-win-x64.exe`,
         `cordy-desktop-${version}-win-x64.exe.blockmap`,
