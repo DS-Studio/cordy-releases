@@ -31,8 +31,8 @@ control, and the known, documented state described below.
 These are disclosed rather than reported:
 
 - Windows installers are not code-signed, so SmartScreen warns on first run.
-- macOS builds are signed with a development identity and are not notarized, so
-  Gatekeeper blocks them by default.
+- macOS builds are signed ad-hoc (0.5.3: with a development identity) and are
+  not notarized, so Gatekeeper blocks them by default.
 - No product currently ships an auto-updater. Updates are manual.
 
 Code signing is planned. Until it ships, verify every download against

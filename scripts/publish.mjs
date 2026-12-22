@@ -156,6 +156,14 @@ const EXPECTED_ASSETS = {
           `cordy-desktop-${version}-win-x64.exe.blockmap`,
         ];
       }
+      // 0.6.9 (2026-12-22) was published for macOS only: Windows stays on
+      // 0.6.8 and Linux on 0.5.3. Named exactly, for the same reason as above.
+      if (version === '0.6.9') {
+        return [
+          `cordy-desktop-${version}-mac-arm64.dmg`,
+          `cordy-desktop-${version}-mac-arm64.zip`,
+        ];
+      }
       return [
         `cordy-desktop-${version}-win-x64.exe`,
         `cordy-desktop-${version}-win-x64.exe.blockmap`,

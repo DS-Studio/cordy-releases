@@ -12,6 +12,17 @@ Dates are the release dates recorded by each product. 中文版本见
 
 ## Cordy Desktop
 
+### 0.6.9 — 2026-12-22
+
+- This release is for macOS on Apple Silicon (arm64) only. On Windows, keep using 0.6.8; on Linux, keep using 0.5.3.
+- It is the first macOS package since 0.5.3, so it also brings the changes listed under 0.5.4 to 0.6.8 to the Mac.
+- Workspaces and notes from 0.5.3 and 0.5.4 are converted on the first launch, and the original files are kept next to the new ones.
+- A workspace's notes can be exported to a zip larger than 4 GB in total or with more than 65,535 files. A single attached file of 4 GB or more is still refused.
+- Pressing Escape inside a submenu closes the whole menu. The left arrow key still goes back one level.
+- The app is signed ad-hoc, without an Apple certificate, and is not notarized. macOS blocks the first launch until you allow it in System Settings; see the macOS install guide.
+- The signature differs from 0.5.3, so macOS may ask for permission to use the saved-password key in your keychain. If you refuse, saved browser passwords cannot be opened, but they are not deleted.
+- Closing a terminal tab on macOS does not warn that a command is still running.
+
 ### 0.6.8 — 2026-12-09
 
 - This release is for Windows (x64) only. There are no macOS or Linux packages for 0.6.8; on those platforms, keep using 0.5.3.

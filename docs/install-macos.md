@@ -3,8 +3,9 @@
 Applies to: Cordy Desktop, **Apple Silicon (arm64) only**. There is no
 Intel (x86_64) build — this app will not run on an Intel Mac.
 
-The build is signed with a local "Apple Development" identity, not a
-Developer ID, and it is **not notarized**. Gatekeeper blocks it by default.
+Since 0.6.9 the build is signed ad-hoc, without an Apple certificate; 0.5.3 was
+signed with a local "Apple Development" identity. Neither is **notarized**, so
+Gatekeeper blocks both by default.
 
 ## What you'll see: Gatekeeper's malware warning
 
@@ -21,9 +22,9 @@ click "Move to Trash".
 ## Why this happens
 
 Gatekeeper requires apps to be notarized (scanned by Apple's automated
-service) before it will open them without a warning. Cordy Desktop is
-code-signed with a local development identity but has not gone through
-notarization yet, so Gatekeeper treats it the same as an unidentified app.
+service) before it will open them without a warning. Cordy Desktop has no
+Developer ID signature and has not gone through notarization yet, so Gatekeeper
+treats it as an unidentified app.
 
 ## How to proceed
 
