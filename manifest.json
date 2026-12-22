@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T14:58:50.203Z",
+  "generated": "2026-12-22T10:02:50.955Z",
   "site": "https://cordy.dsdev.cn",
   "repo": "DS-Studio/cordy-releases",
   "products": [
@@ -8,19 +8,26 @@
       "name": "Cordy Desktop",
       "nameZh": "Cordy 桌面端",
       "status": "released",
-      "version": "0.6.8",
-      "tag": "desktop-v0.6.8",
-      "releasedAt": "2026-12-09T14:58:50.203Z",
+      "version": "0.6.9",
+      "tag": "desktop-v0.6.9",
+      "releasedAt": "2026-12-22T10:02:50.948Z",
       "channel": null,
-      "notes": "0.6.8 is available for Windows x64 only. For macOS (Apple Silicon) and Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Windows-on-ARM build. The Windows installer is not code-signed, so Windows SmartScreen warns you on first run — see the install guide.",
-      "notesZh": "0.6.8 仅提供 Windows x64 版本。macOS（Apple Silicon）与 Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Windows on ARM 版本。Windows 安装包未做代码签名，首次运行时 Windows SmartScreen 会弹出警告——见安装文档。",
+      "notes": "0.6.9 is available for macOS on Apple Silicon only. For Windows (x64), use [Cordy Desktop 0.6.8](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.8). For Linux (x64/arm64), use [Cordy Desktop 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3). There is no Intel Mac or Windows-on-ARM build. The macOS app is not notarized and the Windows installer is not code-signed, so both systems warn you on first run — see the install guides.",
+      "notesZh": "0.6.9 仅提供 macOS（Apple Silicon）版本。Windows（x64）请使用 [Cordy 桌面端 0.6.8](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.6.8)，Linux（x64/arm64）请使用 [Cordy 桌面端 0.5.3](https://github.com/DS-Studio/cordy-releases/releases/tag/desktop-v0.5.3)。没有 Intel Mac 与 Windows on ARM 版本。macOS 应用未经公证，Windows 安装包未做代码签名，首次运行时系统都会弹出警告——见安装文档。",
       "assets": [
         {
-          "file": "cordy-desktop-0.6.8-win-x64.exe",
-          "os": "Windows",
-          "arch": "x64",
-          "size": 130558959,
-          "sha256": "c3f25893f88bb63136869bcb9f49a97a6e41fde078e94b16dc16fdd008ef8fab"
+          "file": "cordy-desktop-0.6.9-mac-arm64.dmg",
+          "os": "macOS",
+          "arch": "arm64",
+          "size": 139742802,
+          "sha256": "5914cb620bc32e880c585829853a3aa9e684f78166f6290ef1b7b8e0cb6460a9"
+        },
+        {
+          "file": "cordy-desktop-0.6.9-mac-arm64.zip",
+          "os": "macOS",
+          "arch": "arm64",
+          "size": 135883172,
+          "sha256": "82c33e8b9e8083d4016f45a252a6ce39e77527d567784d4ef2a7c835b7af4827"
         }
       ]
     },
